@@ -17,7 +17,6 @@ const tabs: Array<{ id: Tab; label: string }> = [
 	{ id: "workspaces", label: "Workspaces" },
 	{ id: "users", label: "Users" },
 	{ id: "classrooms", label: "Classrooms" },
-	{ id: "allowlist", label: "Allowlist" },
 	{ id: "audit-log", label: "Audit Log" },
 	{ id: "server-update", label: "Update" },
 ];
