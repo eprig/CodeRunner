@@ -78,10 +78,12 @@ describe("Code container VS Code defaults", () => {
 		);
 		expect(contents).toContain('then del(."java.jdt.ls.java.home")');
 		expect(contents).toContain(
-			'."java.import.gradle.java.home" //= $projectJavaHome',
+			'."java.import.gradle.java.home" = $projectJavaHome',
 		);
 		expect(contents).toContain('"name": "JavaSE-17"');
-		expect(contents).toContain('"default": true');
+		expect(contents).toContain(
+			'"default": ($projectJavaRuntime == "JavaSE-17")',
+		);
 	});
 
 	test("ships one directly primed Gradle cache layer", async () => {
